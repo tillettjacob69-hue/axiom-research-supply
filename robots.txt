@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://axiom-research-supply.carnelian-bench.workers.dev/sitemap.xml
